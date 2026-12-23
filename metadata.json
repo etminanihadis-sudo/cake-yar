@@ -1,0 +1,6 @@
+{
+  "name": "کیک‌یار | بیکری و سفارش آنلاین کیک",
+  "description": "اپلیکیشن سفارش آنلاین کیک دست‌ساز کیک‌یار با امکان شخصی‌سازی اندازه، طعم خامه، نوشته روی کیک، زمان تحویل و ثبت سفارش آنلاین.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
